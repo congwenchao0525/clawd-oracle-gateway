@@ -1,0 +1,27 @@
+{
+  "name": "clawd-oracle-gateway",
+  "version": "0.1.0",
+  "description": "Private Oracle read-only gateway (run inside VPC) for Clawd/skills",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node src/server.js",
+    "start": "node src/server.js"
+  },
+  "keywords": [
+    "oracle",
+    "fastify",
+    "clawd",
+    "gateway"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@fastify/env": "^5.0.3",
+    "@fastify/swagger": "^9.7.0",
+    "@fastify/swagger-ui": "^5.2.5",
+    "dotenv": "^17.3.1",
+    "fastify": "^5.8.2",
+    "oracledb": "^6.10.0",
+    "zod": "^4.3.6"
+  }
+}
